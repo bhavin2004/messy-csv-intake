@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: messy-csv-intake
+    runtime: docker
+    plan: free
+    autoDeploy: true

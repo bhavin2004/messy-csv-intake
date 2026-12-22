@@ -1,0 +1,89 @@
+{
+  "input_file": "sample_messy.csv",
+  "output_file": "cleaned.csv",
+  "headers": [
+    "name",
+    "email",
+    "phone",
+    "age",
+    "signup_date",
+    "city",
+    "amount_inr"
+  ],
+  "dedupe_keys": [
+    "email"
+  ],
+  "total_input_rows": 12,
+  "output_rows": 9,
+  "empty_rows_removed": 1,
+  "duplicate_rows_removed": 1,
+  "duplicate_key_rows_removed": 1,
+  "rows_with_issues": 5,
+  "issues_by_type": {
+    "invalid_age": 2,
+    "invalid_amount": 1,
+    "invalid_date": 1,
+    "invalid_email": 1,
+    "invalid_phone": 1,
+    "missing_value": 2
+  },
+  "missing_by_column": {
+    "name": 1,
+    "email": 1,
+    "phone": 0,
+    "age": 1,
+    "signup_date": 0,
+    "city": 0,
+    "amount_inr": 1
+  },
+  "issue_examples": [
+    {
+      "line": 4,
+      "field": "email",
+      "value": "rahul-at-example.com",
+      "issue": "invalid_email"
+    },
+    {
+      "line": 4,
+      "field": "age",
+      "value": "thirty",
+      "issue": "invalid_age"
+    },
+    {
+      "line": 5,
+      "field": "name",
+      "value": "",
+      "issue": "missing_value"
+    },
+    {
+      "line": 6,
+      "field": "phone",
+      "value": "123",
+      "issue": "invalid_phone"
+    },
+    {
+      "line": 6,
+      "field": "signup_date",
+      "value": "32/01/2026",
+      "issue": "invalid_date"
+    },
+    {
+      "line": 6,
+      "field": "amount_inr",
+      "value": "-250",
+      "issue": "invalid_amount"
+    },
+    {
+      "line": 10,
+      "field": "email",
+      "value": "",
+      "issue": "missing_value"
+    },
+    {
+      "line": 12,
+      "field": "age",
+      "value": "150",
+      "issue": "invalid_age"
+    }
+  ]
+}
